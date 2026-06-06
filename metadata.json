@@ -1,0 +1,6 @@
+{
+  "name": "Tin Hoc Hoat Hinh AI",
+  "description": "Ung dung hoc Tin hoc hoat hinh tuong tac tich hop Tri Tue Nhan Tao Gemini danh cho hoc sinh Tieu hoc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

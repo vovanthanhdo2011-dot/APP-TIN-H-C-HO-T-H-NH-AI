@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Lexend:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-lexend: "Lexend", sans-serif;
+  
+  --color-brand-blue: #3A86FF;
+  --color-brand-lightblue: #00D2FF;
+  --color-brand-yellow: #FFBE0B;
+  --color-brand-orange: #FF007F;
+  --color-brand-green: #38B000;
+  --color-brand-charcoal: #212529;
+  
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+  --radius-5xl: 2.5rem;
+}
+
+body {
+  font-family: "Nunito", "Lexend", sans-serif;
+  background-color: #F4F7F6;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Custom educational button transitions */
+.kids-shadow-yellow {
+  box-shadow: 0 8px 0px 0px #CC9A06;
+}
+.kids-shadow-blue {
+  box-shadow: 0 8px 0px 0px #1D4ED8;
+}
+.kids-shadow-green {
+  box-shadow: 0 8px 0px 0px #1E7B00;
+}
+.kids-shadow-orange {
+  box-shadow: 0 8px 0px 0px #B8005A;
+}
+
+.kids-btn-active:active {
+  transform: translateY(4px);
+  box-shadow: 0 4px 0px 0px currentColor;
+}
